@@ -259,3 +259,4 @@ figcaption{font-size:.88rem;color:var(--suave);padding-top:10px}
  .js [data-v] .p>span,.js .semana__g .dia__t i,.js .amplo__f::before{transform:none!important}
  .js [data-v] .foto__m img,.js .mapa iframe{clip-path:none!important}
 }
+.p{padding-top:.24em;margin-top:-.24em}
